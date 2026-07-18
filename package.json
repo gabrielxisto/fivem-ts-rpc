@@ -1,0 +1,32 @@
+{
+  "name": "fivem-ts-rpc",
+  "version": "1.0.8", 
+  "author": "Gabriel Xisto",
+  "description": "A TypeScript library for creating RPC servers and clients in FiveM.",
+  "main": "./server/index.js",
+  "types": "./server/index.d.ts",
+  "exports": {
+    "./client": {
+      "types": "./client/index.d.ts",
+      "default": "./client/index.js"
+    },
+    "./server": {
+      "types": "./server/index.d.ts",
+      "default": "./server/index.js"
+    }
+  },
+  "files": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
